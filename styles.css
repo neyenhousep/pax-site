@@ -60,4 +60,5 @@ footer {
 
 img.home-image {
     border-radius: 30px;
+    max-width: 200px;
 }
